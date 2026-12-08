@@ -71,9 +71,11 @@ O guia tem 12 tasks (tarefas) e 72 skills (habilidades). O material está em um 
 | 4.2 | Logging, métricas custom, alertas, tracing, health checks | 3 e 5 |
 | 4.3 | Concorrência, memória, mensageria, cache, gargalos | 1, 2, 3 e 5 |
 
-### 2.2 O que faltava no plano original e onde entrou
+### 2.2 Temas menores que também caem
 
-| Faltava (está no guia oficial) | Dia |
+Estão no guia oficial e são fáceis de esquecer. Não pule:
+
+| Tema | Dia |
 |---|---|
 | EC2, Auto Scaling, EBS, EFS, VPC, ELB, Route 53 e PrivateLink (o básico) | 1 |
 | Serialização de dados (Skill 1.1.7) | 1 |
@@ -85,7 +87,7 @@ O guia tem 12 tasks (tarefas) e 72 skills (habilidades). O material está em um 
 
 ### 2.3 O que estudar menos
 
-- **CodeCommit, App Runner e Amazon Q Developer** estavam no plano, mas **não aparecem na lista oficial de serviços in scope**. A lista não é exaustiva, então eles terão um resumo curto. Nas ferramentas de IA, o foco passa para o **Kiro**.
+- **CodeCommit, App Runner e Amazon Q Developer** **não aparecem na lista oficial de serviços in scope**. A lista não é exaustiva, então há uma menção curta a eles: App Runner no Dia 3, CodeCommit e Q Developer no Dia 5. Nas ferramentas de IA, o foco é o **Kiro**.
 - **Fora do escopo:** Amazon Quick Sight, SageMaker AI, Rekognition, Polly, Strands Agents, Shield, Transfer Family, Storage Gateway e Snow Family.
   - 🪤 Atenção aos nomes: **Amazon Quick está dentro** e **Amazon Quick Sight está fora**.
 - **IA:** escolher modelos, escrever prompts e desenhar RAG (busca de documentos para alimentar o modelo) **não** são cobrados. O que cai é **usar IA com segurança**: acesso, privacidade, filtros, agentes e logs.
@@ -94,17 +96,23 @@ O guia tem 12 tasks (tarefas) e 72 skills (habilidades). O material está em um 
 
 ## 3. Cronograma dos 7 dias
 
-Considerei os **Dias 6 e 7 no fim de semana**, mais leves, e a prova depois deles. Cada arquivo traz os tempos de cada bloco.
+Considerei os **Dias 6 e 7 no fim de semana**, mais leves, e a prova depois deles. Escolha um ritmo:
 
-| Dia | Arquivo | Conteúdo | Tempo |
-|---|---|---|---|
-| 1 | [dia-1.md](dias/dia-1.md) | Fundamentos, **Lambda**, Step Functions | 5h |
-| 2 | [dia-2.md](dias/dia-2.md) | **DynamoDB**, S3, CloudFront, cache, RDS | 5h30 |
-| 3 | [dia-3.md](dias/dia-3.md) | API Gateway, **mensageria**, containers | 5h30 |
-| 4 | [dia-4.md](dias/dia-4.md) | **Segurança**: IAM, Cognito, KMS, segredos, IA | 5h30 |
-| 5 | [dia-5.md](dias/dia-5.md) | CI/CD, IaC, observabilidade, otimização | 5h45 |
-| 6 (FDS) | [dia-6.md](dias/dia-6.md) | Simulado de 40 questões e correção | 2h45 |
-| 7 (FDS) | [dia-7.md](dias/dia-7.md) | Folha de cola e teste relâmpago | 1h30 |
+- **Essencial:** só o arquivo do dia.
+- **Recomendado:** arquivo do dia + aprofundado + simulados ⭐ do dia anterior.
+- **Completo:** o recomendado + os simulados sem ⭐.
+
+| Dia | Arquivo | Conteúdo | Essencial | Recomendado | Completo |
+|---|---|---|---|---|---|
+| 1 | [dia-1.md](dias/dia-1.md) | Fundamentos, **Lambda**, Step Functions | 5h | **5h30** | 5h30 |
+| 2 | [dia-2.md](dias/dia-2.md) | **DynamoDB**, S3, CloudFront, cache, RDS | 5h30 | **6h25** | 6h40 |
+| 3 | [dia-3.md](dias/dia-3.md) | API Gateway, **mensageria**, containers | 5h30 | **6h25** | 7h |
+| 4 | [dia-4.md](dias/dia-4.md) | **Segurança**: IAM, Cognito, KMS, segredos, IA | 5h30 | **6h40** | 7h20 |
+| 5 | [dia-5.md](dias/dia-5.md) | CI/CD, IaC, observabilidade, otimização | 5h45 | **6h55** | 7h30 |
+| 6 (FDS) | [dia-6.md](dias/dia-6.md) | Simulado de 40 questões e correção | 2h45 | **3h25** | 3h45 |
+| 7 (FDS) | [dia-7.md](dias/dia-7.md) | Folha de cola e teste relâmpago | 1h30 | **1h30** | 1h30 |
+
+Os tempos são aproximados. Reserve mais alguns minutos para corrigir cada simulado por serviço. O tempo no topo de cada arquivo é o do ritmo essencial.
 
 **Manhã da prova:** só as seções 1 a 4 do Dia 7.
 
@@ -124,19 +132,31 @@ Nas releituras, faça o contrário: use a parte curta do dia como resumo. Se o t
 
 ### Simulados por serviço (pasta `prova`)
 
-São 16 simulados curtos, só com pegadinhas e confusões comuns. Comece pelo [placar](prova/00-placar.md). Faça os de um dia **na manhã seguinte**, como revisão. Com pouco tempo, faça só os marcados com ⭐.
+São 16 simulados curtos, só com pegadinhas e confusões comuns. Faça os de um dia **na manhã seguinte**, como revisão, e anote o resultado no [placar](prova/00-placar.md).
+
+| Na manhã do | Faça (⭐) | Se sobrar tempo |
+|---|---|---|
+| Dia 2 | [Lambda](prova/01-lambda.md) | [Step Functions](prova/07-step-functions.md) |
+| Dia 3 | [DynamoDB](prova/02-dynamodb.md) | [S3 e CloudFront](prova/03-s3-cloudfront.md), [ElastiCache e RDS](prova/15-elasticache-rds.md) |
+| Dia 4 | [API Gateway](prova/04-api-gateway.md), [SQS e SNS](prova/05-sqs-sns.md) | [EventBridge e Kinesis](prova/06-eventbridge-kinesis.md), [Containers](prova/13-containers.md) |
+| Dia 5 | [IAM e STS](prova/08-iam-sts.md), [KMS e segredos](prova/10-kms-segredos.md) | [Cognito](prova/09-cognito.md), [Bedrock e IA](prova/16-ia-bedrock.md) |
+| Dia 6 | [CI/CD](prova/11-cicd.md), [CloudWatch e X-Ray](prova/14-cloudwatch-xray-cloudtrail.md) | [CloudFormation, SAM e CDK](prova/12-cloudformation-sam-cdk.md) |
 
 ### Só tenho 4 horas hoje. O que corto?
 
-1. **Nunca corte** o mini simulado nem a revisão do dia anterior. São o que mais fixa.
-2. Nos temas **em negrito** da tabela, leia tudo.
-3. Nos outros, leia só as tabelas, as pegadinhas e o resumo de 1 minuto.
+Corte nesta ordem:
+
+1. Os simulados por serviço sem ⭐, depois os com ⭐.
+2. O aprofundado. Leia a parte curta, no arquivo do dia.
+3. Nos temas que **não** estão em negrito no cronograma, leia só as tabelas, as pegadinhas e o resumo de 1 minuto.
+
+**Nunca corte** o mini simulado do dia nem a revisão de 15 minutos do dia anterior. São o que mais fixa.
 
 ---
 
 ## 4. Como estudar
 
-### 4.1 O ciclo de cada capítulo
+### 4.1 O ciclo de cada dia
 
 ```
 Ler ──► Fechar o arquivo e ──► Mini simulado ──► Anotar ──► Rever amanhã
@@ -151,7 +171,7 @@ Memória funciona como cache com TTL: se ninguém acessa o dado, ele expira. Cad
 
 ### 4.3 Flashcards
 
-Use a seção "Resumo de 1 minuto" de cada capítulo.
+Use a seção "Resumo de 1 minuto" de cada dia.
 
 1. Cubra a resposta e **responda antes de olhar**. Só reler dá falsa sensação de saber.
 2. Separe em três grupos:
@@ -164,7 +184,7 @@ Use a seção "Resumo de 1 minuto" de cada capítulo.
 
 ### 4.4 Caderno de erros
 
-Cada dia termina com uma tabela "O que errei hoje". Preencha uma linha por erro:
+Os Dias 1 a 5 terminam com uma tabela "O que errei hoje". Preencha uma linha por erro:
 
 | Tema | O que pensei | O certo | Palavra que ignorei |
 |---|---|---|---|
