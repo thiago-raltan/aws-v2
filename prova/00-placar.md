@@ -5,7 +5,7 @@ São **16 simulados** e **156 questões** de nível médio a difícil, só com o
 ## Quando fazer
 
 - Faça os simulados de um dia **na manhã seguinte**, antes do conteúdo novo. Lembrar depois de dormir fixa mais.
-- Sem tempo para todos? Faça os marcados com ⭐ e deixe os outros para o fim de semana, se sobrar fôlego.
+- Sem tempo para todos? Faça os marcados com ⭐ e deixe os outros para os dias de revisão (Dias 8 e 10), se sobrar fôlego.
 - Não substituem o simulado geral do [Dia 6](../dias/dia-6.md), que treina ritmo e mistura de temas.
 
 ## Meus resultados

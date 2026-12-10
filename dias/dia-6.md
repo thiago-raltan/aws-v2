@@ -1,4 +1,4 @@
-# DIA 6 (fim de semana) — Simulado
+# DIA 6 — Simulado geral (dia leve)
 
 **Tempo:** cerca de 2h45 · Dia leve: **nenhum conteúdo novo**
 

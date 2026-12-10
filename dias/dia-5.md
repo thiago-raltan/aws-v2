@@ -12,7 +12,7 @@
 | Pegadinhas + mini simulado | 45 min |
 | Resumo + anotações | 15 min |
 
-> É o último dia pesado. No fim de semana, só simulado e revisão.
+> É o último dia de conteúdo novo. Daqui em diante, só simulados e revisão.
 
 ---
 

@@ -1,6 +1,10 @@
-# 00 — Plano de estudo: DVA-C03 em 7 dias
+# 00 — Plano de estudo: DVA-C03 em 12 dias
 
-> **Como usar este arquivo:** leia uma vez inteiro no Dia 1 (15 minutos). Depois, volte só ao cronograma do dia e, no Dia 6, à seção 5 (estratégia de prova).
+> **Como usar este arquivo:** leia uma vez inteiro no Dia 1 (15 minutos). Depois, volte só ao cronograma do dia e, no Dia 12, à seção 5 (estratégia de prova).
+>
+> **Calendário:** estudo de 10/12 a 21/12/2026 e prova em **22/12/2026 às 09:00**. Na manhã da prova não há estudo.
+>
+> ⏰ **Prazo para remarcar:** até **21/12 às 09:00** (24 horas antes). Por isso a decisão de fazer ou remarcar é no [Dia 11](dias/dia-11.md).
 
 ---
 
@@ -94,27 +98,34 @@ Estão no guia oficial e são fáceis de esquecer. Não pule:
 
 ---
 
-## 3. Cronograma dos 7 dias
+## 3. Cronograma dos 12 dias
 
-Considerei os **Dias 6 e 7 no fim de semana**, mais leves, e a prova depois deles. Escolha um ritmo:
+Os **Dias 1 a 7** cobrem todo o material-base. Os **Dias 8 a 12** consolidam os erros e medem o nível com dois simulados completos. Escolha um ritmo:
 
 - **Essencial:** só o arquivo do dia.
 - **Recomendado:** arquivo do dia + aprofundado + simulados ⭐ do dia anterior.
 - **Completo:** o recomendado + os simulados sem ⭐.
 
-| Dia | Arquivo | Conteúdo | Essencial | Recomendado | Completo |
-|---|---|---|---|---|---|
-| 1 | [dia-1.md](dias/dia-1.md) | Fundamentos, **Lambda**, Step Functions | 5h | **5h30** | 5h30 |
-| 2 | [dia-2.md](dias/dia-2.md) | **DynamoDB**, S3, CloudFront, cache, RDS | 5h30 | **6h25** | 6h40 |
-| 3 | [dia-3.md](dias/dia-3.md) | API Gateway, **mensageria**, containers | 5h30 | **6h25** | 7h |
-| 4 | [dia-4.md](dias/dia-4.md) | **Segurança**: IAM, Cognito, KMS, segredos, IA | 5h30 | **6h40** | 7h20 |
-| 5 | [dia-5.md](dias/dia-5.md) | CI/CD, IaC, observabilidade, otimização | 5h45 | **6h55** | 7h30 |
-| 6 (FDS) | [dia-6.md](dias/dia-6.md) | Simulado de 40 questões e correção | 2h45 | **3h25** | 3h45 |
-| 7 (FDS) | [dia-7.md](dias/dia-7.md) | Folha de cola e teste relâmpago | 1h30 | **1h30** | 1h30 |
+| Dia | Data | Arquivo / atividade | Conteúdo | Essencial | Recomendado | Completo |
+|---|---|---|---|---|---|---|
+| 1 | 10/12 | [dia-1.md](dias/dia-1.md) | Fundamentos, **Lambda**, Step Functions | 5h | **5h30** | 5h30 |
+| 2 | 11/12 | [dia-2.md](dias/dia-2.md) | **DynamoDB**, S3, CloudFront, cache, RDS | 5h30 | **6h25** | 6h40 |
+| 3 | 12/12 | [dia-3.md](dias/dia-3.md) | API Gateway, **mensageria**, containers | 5h30 | **6h25** | 7h |
+| 4 | 13/12 | [dia-4.md](dias/dia-4.md) | **Segurança**: IAM, Cognito, KMS, segredos, IA | 5h30 | **6h40** | 7h20 |
+| 5 | 14/12 | [dia-5.md](dias/dia-5.md) | CI/CD, IaC, observabilidade, otimização | 5h45 | **6h55** | 7h30 |
+| 6 | 15/12 | [dia-6.md](dias/dia-6.md) | Simulado de 40 questões e correção | 2h45 | **3h25** | 3h45 |
+| 7 | 16/12 | [dia-7.md](dias/dia-7.md) | Folha de cola e teste relâmpago | 1h30 | **1h30** | 1h30 |
+| 8 | 17/12 | [dia-8.md](dias/dia-8.md) | Revisão dirigida: 2 domínios fracos e flashcards de pegadinha | 2h | **3h** | 4h |
+| 9 | 18/12 | [dia-9.md](dias/dia-9.md) | **Simulado completo 1**: 65 questões de fonte externa, sem consulta | 3h30 | **4h** | 4h30 |
+| 10 | 19/12 | [dia-10.md](dias/dia-10.md) | Correção profunda: causa raiz de cada erro | 3h | **4h** | 5h |
+| 11 | 20/12 | [dia-11.md](dias/dia-11.md) | **Simulado completo 2** e **decisão: fazer ou remarcar** | 3h30 | **4h** | 4h30 |
+| 12 | 21/12 | [dia-12.md](dias/dia-12.md) | Véspera: refazer erros de 2 ou 3 temas, folha de cola e descanso a partir das 18h | 2h | **2h45** | 3h |
 
 Os tempos são aproximados. Reserve mais alguns minutos para corrigir cada simulado por serviço. O tempo no topo de cada arquivo é o do ritmo essencial.
 
-**Manhã da prova:** só as seções 1 a 4 do Dia 7.
+**Manhã da prova (22/12, 09:00):** nada de conteúdo. A última leitura é no Dia 12.
+
+**Para estudar longe do PC:** a pasta `DOC` tem as folhas por serviço em Word, para imprimir. Ela não é publicada no site.
 
 ### Arquivos aprofundados (um por dia de semana)
 
@@ -180,7 +191,7 @@ Use a seção "Resumo de 1 minuto" de cada dia.
 |---|---|
 | 🔴 Errei | Hoje à noite e amanhã |
 | 🟡 Acertei com dúvida | Amanhã |
-| 🟢 Acertei na hora | No Dia 6 |
+| 🟢 Acertei na hora | Nos Dias 6 e 12 |
 
 ### 4.4 Caderno de erros
 
@@ -206,7 +217,7 @@ A última coluna é a mais valiosa. Muitos erros são de **leitura**, não de co
 
 > Essas faixas são uma margem de segurança minha, não um critério da AWS. A AWS não publica a conversão de acertos em nota.
 
-**Extra oficial:** o AWS Skill Builder oferece *Official Practice Question Sets* gratuitos, com 20 questões. Veja se já há um para a DVA-C03 e, se houver, faça no Dia 6 ou 7.
+**Extra oficial:** o AWS Skill Builder oferece *Official Practice Question Sets* gratuitos, com 20 questões. Veja se já há um para a DVA-C03 e, se houver, use no Dia 9 e faça a revisão no Dia 10.
 
 ---
 
@@ -310,10 +321,16 @@ Na revisão, só troque a resposta se achar um **motivo concreto**, como uma pal
 - [ ] Dia 5
 - [ ] Dia 6: simulado — acertos: ____ / 40
 - [ ] Dia 7: teste relâmpago — acertos: ____ / 20
+- [ ] Dia 8: dois domínios fracos revisados
+- [ ] Dia 9: simulado completo 1 — acertos: ____ / 65
+- [ ] Dia 10: correção profunda concluída
+- [ ] Dia 11: simulado completo 2 — acertos: ____ / 65 · decisão: manter ou remarcar (até 21/12, 09:00)
+- [ ] Dia 12: erros refeitos, folha de cola lida, parar às 18h
+- [ ] Prova: 22/12 às 09:00
 
 ---
 
-## 7. Links oficiais consultados (07/12/2026)
+## 7. Links oficiais consultados (09/12/2026)
 
 - [Guia da prova DVA-C03](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html)
 - [Mudanças da C02 para a C03](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/dva-03-comparison.html)

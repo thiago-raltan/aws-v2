@@ -740,8 +740,8 @@ A **resource-based policy** da Lambda (`lambda:InvokeFunction` para o principal 
 | 3 | [SQS, SNS, EventBridge, Kinesis](dia-3-mensageria.md) | [API Gateway e **containers (ECR, ECS, EKS, Fargate)**](../dias/dia-3.md) |
 | 4 | [IAM, STS, Cognito, KMS](dia-4-seguranca.md) | [Secrets Manager, Parameter Store, certificados e **segurança de IA**](../dias/dia-4.md) |
 | 5 | [CI/CD, Beanstalk, CloudFormation, SAM, CDK](dia-5-deploy.md) | [CloudWatch, X-Ray, otimização](../dias/dia-5.md) |
-| 6 (FDS) | — | [Simulado](../dias/dia-6.md) |
-| 7 (FDS) | — | [Revisão das pegadinhas](../dias/dia-7.md) |
+| 6 | — | [Simulado](../dias/dia-6.md) |
+| 7 | — | [Revisão das pegadinhas](../dias/dia-7.md) |
 
 ---
 

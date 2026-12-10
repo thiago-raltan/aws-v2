@@ -1,4 +1,4 @@
-# DIA 7 (fim de semana) — Revisão final e folha de cola
+# DIA 7 — Folha de cola e teste relâmpago (dia leve)
 
 **Tempo:** cerca de 1h30 · Dia leve: **nada novo**
 
@@ -9,7 +9,7 @@
 | Teste relâmpago | 20 min |
 | Estratégia e checklist | 15 min |
 
-**Na manhã da prova:** releia só a folha de cola (seções 1 a 4).
+**Na véspera da prova (Dia 12):** releia só a folha de cola (seções 1 a 4). Na manhã da prova, não estude.
 
 > *c.* = valor **clássico**, comum em simulados. *a.* = valor **atual** da documentação (07/12/2026).
 
